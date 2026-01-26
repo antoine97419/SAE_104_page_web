@@ -4,12 +4,16 @@ if (yearSpan) {
   yearSpan.textContent = new Date().getFullYear();
 }
 
-// Met en souligner le menue selectionner
+
+
+//Met en couleur le menue séléctionner
 const links = document.querySelectorAll("header a");
-const currentPage = window.location.pathname.split("/").pop();
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
 links.forEach(link => {
   if (link.getAttribute("href") === currentPage) {
-    link.style.textDecoration = "underline";
+    link.classList.add("active");
   }
 });
+
+

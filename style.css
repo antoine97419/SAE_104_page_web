@@ -1,8 +1,12 @@
 body{
   font-family: Arial, sans-serif;
   margin: 0;
-  background: #f5f5f5;
+  background: linear-gradient(to right, #ea6690, #764ba2);
   color: #222;
+}
+
+html, body {
+  cursor: url("Image/Curseur_redim.png") 40 25, auto;
 }
 
 header{
@@ -11,11 +15,17 @@ header{
   text-align: center;
 }
 
-header a{
+header a {
   color: white;
   text-decoration: none;
-  margin: 0 10px;
-  font-weight: bold;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+header a.active {
+  background: linear-gradient(to right, #ea6690, #764ba2);
+  color: white;
+  border-radius: 12px;
 }
 
 header a:hover{
@@ -45,4 +55,26 @@ p, li{
   font-size: 16px;
   line-height: 1.5;
 }
+
+a, button {
+  cursor: url("Image/Curseur_redim.png") 40 25, auto;
+}
+
+.social-links a {
+  font-size: 32px;
+  margin-left: 15px;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #ff7aa2;
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+
 
